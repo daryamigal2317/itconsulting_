@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Технологии и финансовая экспертиза</title>
+<meta name="description" content="IT-разработка и консалтинг в области финансового контроля, учёта и управления активами.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1E2422;
+  --ink-soft:#5B6360;
+  --paper:#EDEDE8;
+  --card:#FFFFFF;
+  --sage:#6E8F80;
+  --sage-deep:#3F574C;
+  --wheat:#D9CE72;
+  --line:rgba(30,36,34,.14);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Golos Text",system-ui,sans-serif;font-size:17px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:Onest,system-ui,sans-serif;font-weight:500;line-height:1.2;margin:0}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-deep)}
+
+header{position:sticky;top:0;z-index:10;background:rgba(237,237,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:Onest;font-weight:500;letter-spacing:.14em;font-size:14px}
+.mark{width:20px;height:20px;flex:none}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;color:var(--ink-soft)}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--sage-deep)}
+.btn{display:inline-block;border:1px solid var(--ink);border-radius:2px;padding:10px 20px;font-size:15px;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn-solid{background:var(--ink);color:var(--paper)}
+.btn-solid:hover{background:var(--sage-deep);border-color:var(--sage-deep)}
+.nav .btn{padding:8px 16px}
+@media(max-width:860px){.nav ul,.nav .btn{display:none}}
+
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.fan{position:absolute;left:-120px;top:-40px;width:520px;height:520px;opacity:.5;pointer-events:none}
+.hero-in{position:relative;padding:104px 0 96px;max-width:680px}
+h1{font-size:clamp(34px,5.2vw,58px);letter-spacing:-.02em;margin-bottom:22px}
+.lede{font-size:19px;color:var(--ink-soft);max-width:540px;margin-bottom:34px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.wave{width:100%;height:22px;display:block}
+
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+.h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.01em;margin:10px 0 40px}
+
+.dirs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.dir{background:var(--card);padding:38px 34px;text-decoration:none;display:block;transition:background .2s}
+.dir:hover{background:#F7F7F3}
+.dir svg{color:var(--sage)}
+.dir h3{font-size:22px;margin:18px 0 12px}
+.dir p{color:var(--ink-soft);font-size:16px}
+.dir .go{margin-top:18px;font-size:15px;color:var(--sage-deep)}
+@media(max-width:760px){.dirs{grid-template-columns:1fr}}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.cell{background:var(--card);padding:26px 24px}
+.cell .n{font-family:Onest;font-size:12px;color:var(--sage);letter-spacing:.1em}
+.cell h3{font-size:17px;margin:10px 0 8px}
+.cell p{font-size:15px;color:var(--ink-soft)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.stat .v{font-family:Onest;font-size:44px;font-weight:500;letter-spacing:-.02em;line-height:1}
+.stat .k{font-size:14px;color:var(--ink-soft);margin-top:8px}
+.stat{border-top:2px solid var(--wheat);padding-top:16px}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr;gap:20px}}
+
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{border:1px solid var(--line);border-radius:2px;padding:8px 16px;font-size:15px;color:var(--ink-soft);background:var(--card)}
+
+.form{background:var(--card);border:1px solid var(--line);padding:40px 34px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+label{display:block;font-size:13px;color:var(--ink-soft);margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:11px 13px}
+input:focus,textarea:focus{outline:2px solid var(--sage);outline-offset:1px;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink-soft);margin:16px 0 22px}
+.consent input{width:16px;height:16px;flex:none;margin-top:3px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+
+footer{padding:44px 0;font-size:14px;color:var(--ink-soft)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap nav">
+  <div class="logo">
+    <svg class="mark" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 14L8 4l3 6 2-3 5 7" stroke="#6E8F80" stroke-width="1.6"/></svg>
+    КОМПАНИЯ
+  </div>
+  <ul>
+    <li><a href="#it">Услуги</a></li>
+    <li><a href="#podhod">Подход</a></li>
+    <li><a href="#opyt">Проекты</a></li>
+    <li><a href="#kontakty">Контакты</a></li>
+  </ul>
+  <a class="btn" href="#kontakty">Обсудить задачу</a>
+</div>
+</header>
+
+<div class="hero">
+  <svg class="fan" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+    <g stroke="#6E8F80" stroke-width=".7">
+      <path d="M20 150L280 40"/><path d="M20 150L280 62"/><path d="M20 150L280 84"/>
+      <path d="M20 150L280 106"/><path d="M20 150L280 128"/><path d="M20 150L280 150"/>
+      <path d="M20 150L280 172"/><path d="M20 150L280 194"/><path d="M20 150L280 216"/>
+      <path d="M20 150L280 238"/><path d="M20 150L280 260"/>
+    </g>
+    <circle cx="20" cy="150" r="4" fill="#6E8F80"/>
+  </svg>
+  <div class="wrap hero-in">
+    <p class="eyebrow">Разработка и консалтинг</p>
+    <h1>Технологии и финансовая экспертиза для сложных проектов</h1>
+    <p class="lede">Разрабатываем IT-решения и сопровождаем компании в вопросах финансового контроля, учёта и управления активами.</p>
+    <div class="cta">
+      <a class="btn btn-solid" href="#kontakty">Оставить заявку</a>
+      <a class="btn" href="#it">Посмотреть услуги</a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 22" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 11q30-11 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#D9CE72" stroke-width="1.4" fill="none"/>
+  </svg>
+</div>
+
+<section id="it">
+  <div class="wrap">
+    <p class="eyebrow">Два направления</p>
+    <h2 class="h2">Выберите, что вам ближе</h2>
+    <div class="dirs">
+      <a class="dir" href="#it">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
+        <h3>IT-разработка</h3>
+        <p>Веб и мобильные приложения, автоматизация процессов, интеграции, инфраструктура, информационная безопасность.</p>
+        <div class="go">Перейти в раздел →</div>
+      </a>
+      <a class="dir" href="#consult">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3v18M5 8h14M7 8l-3 6h6zM17 8l-3 6h6z"/></svg>
+        <h3>Консалтинг</h3>
+        <p>Финансовый и управленческий анализ, сопровождение контрольных мероприятий, ревизии, инвестиционные проекты.</p>
+        <div class="go">Перейти в раздел →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="consult">
+  <div class="wrap">
+    <p class="eyebrow">Ключевые услуги</p>
+    <h2 class="h2">Что мы делаем</h2>
+    <div class="grid">
+      <div class="cell"><div class="n">IT</div><h3>Веб-разработка</h3><p>Корпоративные порталы, личные кабинеты, внутренние сервисы.</p></div>
+      <div class="cell"><div class="n">IT</div><h3>Автоматизация</h3><p>Внедрение и доработка CRM, ERP, электронного документооборота.</p></div>
+      <div class="cell"><div class="n">IT</div><h3>Инфраструктура</h3><p>Облачные решения, хранилища, отказоустойчивость, мониторинг.</p></div>
+      <div class="cell"><div class="n">IT</div><h3>Безопасность</h3><p>Аудит защищённости, разграничение доступа, защита данных.</p></div>
+      <div class="cell"><div class="n">Консалтинг</div><h3>Сопровождение проверок</h3><p>Подготовка к взаимодействию с органами финансового контроля.</p></div>
+      <div class="cell"><div class="n">Консалтинг</div><h3>Ревизия ФХД</h3><p>Оценка состояния учёта, инвентаризация активов и обязательств.</p></div>
+      <div class="cell"><div class="n">Консалтинг</div><h3>ГЧП и концессии</h3><p>Подготовка проекта, анализ рисков, прогноз доходности.</p></div>
+      <div class="cell"><div class="n">Консалтинг</div><h3>Раздельный учёт</h3><p>Методологическое сопровождение, проверка калькуляций.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="podhod">
+  <div class="wrap">
+    <p class="eyebrow">В цифрах</p>
+    <h2 class="h2">Опыт компании</h2>
+    <div class="stats">
+      <div class="stat"><div class="v">12</div><div class="k">лет на рынке</div></div>
+      <div class="stat"><div class="v">140+</div><div class="k">реализованных проектов</div></div>
+      <div class="stat"><div class="v">40</div><div class="k">специалистов в штате</div></div>
+      <div class="stat"><div class="v">6</div><div class="k">отраслей</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="opyt">
+  <div class="wrap">
+    <p class="eyebrow">Отраслевой опыт</p>
+    <h2 class="h2">С кем работаем</h2>
+    <div class="tags">
+      <span class="tag">Фармацевтика</span>
+      <span class="tag">Промышленное оборудование</span>
+      <span class="tag">Линейное строительство</span>
+      <span class="tag">Социальная инфраструктура</span>
+      <span class="tag">Организации с госучастием</span>
+    </div>
+  </div>
+</section>
+
+<section id="kontakty">
+  <div class="wrap">
+    <p class="eyebrow">Контакты</p>
+    <h2 class="h2">Обсудить задачу</h2>
+    <form class="form" id="f">
+      <div class="row">
+        <div><label for="n">Имя</label><input id="n" name="name" required></div>
+        <div><label for="e">Почта</label><input id="e" name="email" type="email" placeholder="name@company.ru" required></div>
+      </div>
+      <div><label for="m">Кратко о задаче</label><textarea id="m" name="message"></textarea></div>
+      <div class="consent"><input type="checkbox" id="c" required><label for="c" style="margin:0">Согласен на обработку персональных данных</label></div>
+      <button class="btn btn-solid" type="submit">Отправить</button>
+      <p id="ok" style="display:none;margin-top:16px;color:var(--sage-deep)">Заявка отправлена. Ответим в течение рабочего дня.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 Компания. Все права защищены.</div>
+    <div>Политика конфиденциальности · Согласие на обработку ПДн</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  document.getElementById('ok').style.display='block';
+});
+</script>
+</body>
+</html>
